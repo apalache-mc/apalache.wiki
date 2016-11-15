@@ -16,3 +16,7 @@ Examples of plugins include:
 - Abstraction: ...
 - Source Tracing: Follows the ID substitution chain and identifies the original code in the specification file, that has been transformed into the given expression.
 - ...
+
+# Plugin Chains
+
+TODO, UPLOAD PICTURES
