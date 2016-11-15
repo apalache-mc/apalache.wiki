@@ -1,1 +1,1 @@
-Welcome to the apalache wiki!
+<WHY APALACHE PLACEHOLDER>
