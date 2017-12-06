@@ -1,3 +1,3 @@
 [WHY APALACHE PLACEHOLDER]
 
-Link to Foryte page [here](http://forsyte.at/research/apalache/).
+Link to Forsyte page [here](http://forsyte.at/research/apalache/).
