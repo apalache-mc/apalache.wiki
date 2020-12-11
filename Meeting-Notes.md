@@ -18,7 +18,7 @@ requests. By doing so, we make sure that:
 - [x] Move meetings notes to the wiki (@shonfeder)
 - [x] Start an Apalache twitter account (@shonfeder)
     - We decided to communicate through the informal account for now
-- [ ] Add PR template to remind contributors to...
+- [x] Add PR template to remind contributors to...
     - add tests
     - add documentation
     - update release notes
