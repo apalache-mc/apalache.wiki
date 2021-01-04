@@ -10,6 +10,19 @@ requests. By doing so, we make sure that:
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
 
+## 04.01.2021 -- Strategy Meeting 
+
+ Agenda (Igor):
+
+   - intro Vitor
+   - post-holiday chat
+   - releases:
+     - weekly releases
+     - two editions: community (feedback) and privacy (no feedback)
+     - how to highlight major releases?
+   - January iteration:
+     - what shall we include?
+     - what are the high-level goals?
 
 ## 10.12.2020 -- Strategy Meeting 
 
