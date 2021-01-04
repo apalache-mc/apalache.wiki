@@ -23,6 +23,7 @@ requests. By doing so, we make sure that:
    - January iteration:
      - what shall we include?
      - what are the high-level goals?
+   - document the process
 
 ## 10.12.2020 -- Strategy Meeting 
 
