@@ -36,10 +36,10 @@ requests. By doing so, we make sure that:
     - add tests
     - add documentation
     - update release notes
-- [ ] Implement a weekly release cadence (with stable releases cut whenever it
+- [x] Implement a weekly release cadence (with stable releases cut whenever it
       makes sense due to feature-set)
-- [ ] Plan for an alpha quality release for March
-- [ ] Write up plans for dev process going forward:
+- [x] Plan for an alpha quality release for March
+- [x] Write up plans for dev process going forward:
 - [x] Schedule monthly strategy meeting (invite Andrey)
 
 ### Discussion
