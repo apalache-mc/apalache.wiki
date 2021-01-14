@@ -1,3 +1,11 @@
-[WHY APALACHE PLACEHOLDER]
 
-Link to Forsyte page [here](http://forsyte.at/research/apalache/).
+## Resources
+
+### Websites
+
+- Current webpage: https://apalache.informal.systems
+- Old forsyte webpage: http://forsyte.at/research/apalache/
+
+### Development
+
+- (private) project board: https://github.com/orgs/informalsystems/projects/4
