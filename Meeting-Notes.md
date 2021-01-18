@@ -10,6 +10,37 @@ requests. By doing so, we make sure that:
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
 
+## 18.01.2021 -- Standup
+
+### Last week
+
+- Jure: Working on manual on assignments and actions
+- Igor: Landing multi-core + manual
+- Shon: Release pipeline
+
+### Topics
+
+- Igor: We'll need to run integration tests with our different different model checkers
+  - Shon: Let's make sure those are exposed via feature flags we can toggle from the CLI, via environment variables, then we can just run the integration tests in a build matrix with the different env-vars set.
+- Andrey: Needs [#191](https://github.com/informalsystems/apalache/issues/191) and [#79](https://github.com/informalsystems/apalache/issues/79) for MBT.
+  - How urgent? Not currently blocking, but the promise of MBT is somewhat stifled until these are landed.
+  - Igor: We'll plan to get to these in Feb.
+- Igor: Traffic to our repo is up.
+  - See https://github.com/informalsystems/apalache/graphs/traffic
+  - Seems to correspond to our release announcement, so let's do more of that.
+ 
+### Action items
+
+- [ ] (Igor) Open issue for integration test matrix
+- [ ] (Shon) New release with breaking fix by EOD
+- [ ] (Jure) Add changelog entry for breaking fix
+
+### This week
+
+- Jure: Bugfixes and refactoring
+- Igor: Sequential model checker + type checker
+- Shon: Finish release pipeline, then focus on benchmarks
+
 ## 04.01.2021 -- Strategy Meeting 
 
  Agenda (Igor):
