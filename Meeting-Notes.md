@@ -32,8 +32,8 @@ requests. By doing so, we make sure that:
 ### Action items
 
 - [ ] (Igor) Open issue for integration test matrix
-- [ ] (Shon) New release with breaking fix by EOD
-- [ ] (Jure) Add changelog entry for breaking fix
+- [x] (Shon) New release with breaking fix by EOD
+- [x] (Jure) Add changelog entry for breaking fix
 
 ### This week
 
