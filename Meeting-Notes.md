@@ -10,6 +10,79 @@ requests. By doing so, we make sure that:
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
 
+## 01.04.2021 -- Strategy Meeting
+
+### Agenda
+
+- Shon: stepping back after benchmarks are sorted for some focused time on Tracer
+- Andrey: Prioritizing MBT support
+
+## 01.02.2021 -- Retro Meeting
+
+### January Retro
+
+#### Went well
+
+- Releases automated (have released approximately weekly)
+- Got external contributor!
+  - We don't know him.
+  - Making very small doc contributions to typos etc.
+- Published nice looking docs
+- 33 twitter followers :)
+  - Igor has also started requesting upvotes/downvotes on feature issues. Good way to get feedback
+- more focus on features
+  - (aside from some distractions)
+- we have scalafmt! No fighting over spaces :-)
+  - so integrate your editors: https://scalameta.org/scalafmt/docs/installation.html#intellij
+- there is constant traffic on github -- the effect of releases
+  - (igor) this is new
+- metrics on dev velocity are up (ito of commits/loc)
+- (igor) scoping issues much better now
+
+#### Didn't go well
+
+- external issues cause deviation from the plan
+- execution statistics does not show up yet
+  - indicating that people haven't opted in and/or aren't using it
+  - (Andrey) we probably need to provide some incentive, like automate bug reports but only if people opt in to stats sharing.
+- (shon) didn't close most of my issues (including the benchmarks)
+
+    - infra is painful in general?
+
+    - Maven is rough?
+
+- (shon) getting tired of infra :/
+  - breaks will be coming
+- Didn't close out our milestone issues
+  - this is just part of learning our cadence
+  - should get better over time
+  - getting visibility on our progress is the main thing, and that's working!
+- emoji's in the new docs :(
+
+#### How to improve
+
+- start breaking down conceptual issues, to refactor into smaller tasks
+- find a way of tracking small contributors/acknowledgements (not necessarily in the license)
+- support emojis in docs
+- integrate stats sharing with automated bug reports
+- maybe SBT would make builds nicer?
+  - but there's a good amount of risk here too
+  - we can consider this after the Alpha release
+
+### Arrange next month's milestone
+
+- Andre: wants some MBT issues in Feb
+  - Exhaustive checking
+  - JSON serialization of all key data
+  - Will discuss in more detail on Thursday
+- Review outstanding January issues
+  - Backlog or pull into Feb (pulled everything into Feb)
+
+### Topics
+
+- Type checker is renamed to "Snowcat"
+- We'll do strategy planning on Thursday
+
 ## 18.01.2021 -- Standup
 
 ### Last week
