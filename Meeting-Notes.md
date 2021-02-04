@@ -10,12 +10,90 @@ requests. By doing so, we make sure that:
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
 
-## 01.04.2021 -- Strategy Meeting
+## 02.04.2021 -- Strategy Meeting
 
-### Agenda
+### Action items:
+    
+- [ ] Andrey: Add issue for "exhaustiveness" separately (Andrey)
+  - Detail suggested approach for the BFS + incremental counter example report
+    - Should reference #79
+- [ ] Jure: Break up the type inference integration into smaller issues
+- [ ] Igor: Send link re: TLC serialization to JSON to Andrey
 
-- Shon: stepping back after benchmarks are sorted for some focused time on Tracer
+### This month
+
+- Igor: 
+    - Continue on type checker
+    - Manual
+- Jure: 
+    - https://github.com/informalsystems/apalache/issues/265
+    - BFS + incremental counter example report
+    - Type inference integration?
+- Shon: 
+    - wrapping up benchmarking in CI (hopefully this week)
+    - Then stepping back for the quarter for some focused time on Tracer & PBT (for at least a couple weeks)
+    - still available for code review and critical support
+
+### Discussion
+
 - Andrey: Prioritizing MBT support
+
+    - "incremental bug finding": https://github.com/informalsystems/apalache/issues/79
+
+    - Igor: revive "DFS"?
+
+    - Andrey: No :)
+
+    - BFS is preferable because it finds the buggy cases sooner (?)
+
+      - Maybe Jure can work on this?
+
+      - Need simple output
+
+    - Why are we not prioritizing this in Feb?
+
+      - Igor: not essential for April Alpha release
+
+      - Need clear sense for what Andrey wants
+
+    - Andrey:
+
+      - I want simplest approach for exhaustive search.
+
+      - I want one counter example per sequence.
+
+         - Igor: So we want BFS + counter example detection.
+
+- Jure: need substantive feature to work on
+    - Type inference integration?
+    - Counterexamples? <-- Critical path to alpha release
+
+        - https://github.com/informalsystems/apalache/issues/265
+
+        - Improving output format
+
+       - Track source location of errors
+       - UI question or bug? UI bug.
+       - Igor: Will need to write tests
+
+           - So we'll need to cat out the contents of the counter example file that's generated in the integration test?
+
+    - What output should this be?
+
+    - Reference TLC to see what kind of info it reports.
+
+    - It reports which state giving a counter example was triggerd by which action.
+
+    - Extract spec into tree of operators that are actions.
+
+    - Then annotate every operator with an "action" annotation.
+
+- Igor: what do we need for the Alpha release?
+
+    - Type checker
+
+    - Counterexamples work from #265
+
 
 ## 01.02.2021 -- Retro Meeting
 
