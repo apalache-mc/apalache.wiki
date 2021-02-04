@@ -14,7 +14,7 @@ requests. By doing so, we make sure that:
 
 ### Action items:
     
-- [ ] Andrey: Add issue for "exhaustiveness" separately (Andrey)
+- [x] Andrey: Add issue for "exhaustiveness" separately (Andrey) - done [#542](https://github.com/informalsystems/apalache/issues/542)
   - Detail suggested approach for the BFS + incremental counter example report
     - Should reference #79
 - [ ] Jure: Break up the type inference integration into smaller issues
