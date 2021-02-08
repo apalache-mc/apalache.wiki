@@ -9,6 +9,81 @@ requests. By doing so, we make sure that:
  - We use the tools that we master (our text editors and GitHub),
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
+## 08.02.2021 -- Standup
+
+### Action items
+
+- [ ] Jure: Look at what TLC does with the `--continue` flag, and see how that format works.
+- [ ] Igor: Make sure an issue is open for TLA -> Python converter
+    - Jure and Shon expressed skepticism about the value of this 
+- [ ] Jure: Connect with Andrey to determine how to output 
+
+
+### Last week
+
+- Jure: PR with counterexample output clenaup
+    - Will address change request in followup PR.
+    - Jure is having to cleanup some tech debt with PrettyWriter/PrintWriter
+- Igor: Discussion with Alexander N re: Python examples in Manual
+    - He's advocating for more pragmatic Python examples.
+    - The discussion is helping to refine our plans for translator from TLA to Python.
+- Shon:
+    - Benchmarks are now running automatically in CI: 
+
+### This week
+
+
+#### Igor 
+
+- Reformatted entire code base
+- Adding types as implicits PR [#557](https://github.com/informalsystems/apalache/pull/557)
+    - Jure: Does this actually save anything over just adding a map?
+        - Igor: 
+            - Will just be a reference, won't need to look into the hash table to find your type.
+            - If you store the type annotations in a hashtable, then all transformations need to creat a chain of references to expressions IDs that we'd need to trace back to get the types.
+    - Jure: Gennerally worried in using implicits that we'll get bugs that are hard to see, because it'll occurr in a place we're not looking.
+    - Igor: I want to gradually introduce type-aware behavior without breaking everything at once.
+    - Jure: Do we have adequate tests for this change?
+    - Jure: Worried we'll open up the potential for cascade of breakages
+
+#### Jure
+
+- Andrey's transition sequence counterexample search
+    - But what is the behavior of this tool supposed to be?
+    - Current output: we right everything to 3 output files.
+        - Do we make separate files for each counter example?
+        - Shon: Why not a stream of json objects?
+        - Jure: We need compatibility with TLC.
+            - So in that case we have to output the format that TLC takes
+        - Igor: 
+            - We'll dump each counterexample to a single file.
+            - And create an index file that lists all of these output files.
+        - Igor: Look at what TLC does with the `--continue` flag, and see how that format works.
+    - Jure: I think the constant need to be TLC compatible is holding us back.
+        - It's good in the inputs, but unnecessary in the output.
+        - Igor: But outputs are important for potential integration with toolbox.
+        - Shon: Could we put compatible outputs on the backlog until it's pressing?
+            - Seems to agreement with this.
+    - Igor: For the counteraxmple output, it's important to be able to load them in TLC and walk through them.
+    - Shon: Let's make sure we prioritze Andrey's immediate needs and we can then iterate on the output for TLC compability later.
+- Finishing up pending PRs
+
+
+### Additional discussion items
+
+- Igor: Our CLI parser is non-standard.
+    - E.g. can simplify passing multiple lists.
+    - Let's be on the lookout for finding a good CLI parsing lib.
+- Parallel exhaustive model checking would be cool, but not a priority.
+
+
+### Action items from last week:
+    
+- [x] Andrey: Add issue for "exhaustiveness" separately (Andrey) - done [#542](https://github.com/informalsystems/apalache/issues/542)
+  - Detail suggested approach for the BFS + incremental counter example report
+    - Should reference #79
+- [x] Igor: Send link re: TLC serialization to JSON to Andrey
+- [X] Jure: Break up the type inference integration into smaller issues
 
 ## 02.04.2021 -- Strategy Meeting
 
