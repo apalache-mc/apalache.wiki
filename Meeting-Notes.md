@@ -76,15 +76,6 @@ requests. By doing so, we make sure that:
     - Let's be on the lookout for finding a good CLI parsing lib.
 - Parallel exhaustive model checking would be cool, but not a priority.
 
-
-### Action items from last week:
-    
-- [x] Andrey: Add issue for "exhaustiveness" separately (Andrey) - done [#542](https://github.com/informalsystems/apalache/issues/542)
-  - Detail suggested approach for the BFS + incremental counter example report
-    - Should reference #79
-- [x] Igor: Send link re: TLC serialization to JSON to Andrey
-- [X] Jure: Break up the type inference integration into smaller issues
-
 ## 02.04.2021 -- Strategy Meeting
 
 ### Action items:
@@ -92,8 +83,8 @@ requests. By doing so, we make sure that:
 - [x] Andrey: Add issue for "exhaustiveness" separately (Andrey) - done [#542](https://github.com/informalsystems/apalache/issues/542)
   - Detail suggested approach for the BFS + incremental counter example report
     - Should reference #79
-- [ ] Jure: Break up the type inference integration into smaller issues
-- [ ] Igor: Send link re: TLC serialization to JSON to Andrey
+- [x] Jure: Break up the type inference integration into smaller issues
+- [x] Igor: Send link re: TLC serialization to JSON to Andrey
 
 ### This month
 
