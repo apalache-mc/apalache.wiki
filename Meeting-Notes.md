@@ -33,7 +33,7 @@ Something more natural would be
 
 ```
 "and": [
-  {"op": "eq", args: [true, 0]}
+  {"op": "eq", "args": [true, 0]}
 ]
 ```
 
