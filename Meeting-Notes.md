@@ -9,6 +9,50 @@ requests. By doing so, we make sure that:
  - We use the tools that we master (our text editors and GitHub),
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
+# Apalache Meeting Notes
+
+## 2021.02.22 -- Standup
+
+### This week
+
+#### JSON Encoding 
+
+https://github.com/informalsystems/apalache/issues/595
+
+This structure is strange:
+
+```
+        "and": [
+          {
+            "eq": true,    <---------------!!!
+            "arg": 0
+          },
+```
+
+Something more natural would be
+
+```
+"and": [
+  {"op": "eq", args: [true, 0]}
+]
+```
+
+- Shon: Can we use something like https://circe.github.io/circe/codec.html ?
+    - Igor: We need to be sure that scalars "(ints and bools and stuff)" get unwrapped into the expected JSON values instead of a customized form.
+    - Jure will explore this.
+- Shon: Looking back, this is a case where we would have benefited from more code review. Is this something we need to be aware of for MBT development in general? Should we be devoting cycles to reviewing MBT dev (and vice versa)?
+
+#### re: Python encoding 
+
+- Jure: Let's integrate the feedback on this, by creating a section that compares naive translation (using `Range` and mutable sets) with the actual encoding needed.
+
+#### Bug reports
+
+- A few came in via Zulip last week. We're trying to prioritize them effectively.
+- This is good quality feedback, but we've some concerns about getting overhwelmed.
+- Shon: Hopefully we'll get ahead of the bugs because the software will stabalize, and if we get many more users that will also come with some contributors or exper users who can help field some of the response.
+
+
 ## 08.02.2021 -- Standup
 
 ### Action items
