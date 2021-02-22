@@ -34,7 +34,8 @@ Something more natural would be
 ```
 {"op": "and",
  "args" : [
-  {"op": "eq", "args": [true, 0]}, ... ]
+  {"op": "eq", "args": [true, 0]}],
+  ...
 ]
 ```
 
