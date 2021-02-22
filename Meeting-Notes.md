@@ -32,8 +32,9 @@ This structure is strange:
 Something more natural would be
 
 ```
-"and": [
-  {"op": "eq", "args": [true, 0]}
+{"op": "and",
+ "args" : [
+  {"op": "eq", "args": [true, 0]}, ... ]
 ]
 ```
 
