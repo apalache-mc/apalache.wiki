@@ -9,7 +9,55 @@ requests. By doing so, we make sure that:
  - We use the tools that we master (our text editors and GitHub),
  - We do not have to transfer the common knowledge between email, notion, roam,
    google docs, or whatever comes next.
+
 # Apalache Meeting Notes
+
+## Retro -- 2021.02.25
+
+### What went well
+
+- benchmarks seem to show the tool is behaving well
+- interaction with new users (zulip and github)
+- releases at regular cadence
+  - seems to be improving our traffic
+- more user attention according to github stats
+- now that we have external issues and contributors, we may be disappoint expectations from external users/contributors
+    - This puts psychological pressure on us to keep up and deal with the work effectively
+    - Some worries about pending overload
+        - Perhaps a first-responder role?
+            - Only when we scale up, with bigger headcount.
+
+### What didn't go well
+
+- stuck with the reply to Alexander (need to figure out how deal with that in the future)
+  - We'll need to find a way to deal with persistent disagreements from external contributors
+  - Causes context switching, do we need to be more careful about keeping out of band contributions on the backlog until we have bandwidth for them?
+- ad hoc decisions to change pretty-writing
+  - Stemmed from counterexample printing
+  - The change was necessary, but our handling was too improvised
+  - We need to document process better and/or keep scope more focused
+  - So maybe spin off followup issues rather than increasing the scope of the current work
+- Irregular JSON serialization caused problems (turned up late)
+  - outdated code
+  - discovered by new user
+
+### How to improve
+
+- [ ] Add test coverage metrics
+  - Should turn up dead code
+- [ ] more unit tests, including property-based tests
+  - [ ] Add PBT to ensure serialization is inverse of deserialization for JSON
+- [ ] Instead of increasing scope of work items, create followup issues and deal with them sequentially
+- [ ] Schedule a "feature audit" to make sure our CLI is sensible and well tested
+- [ ] Write a document that exposes our API
+- Hiring to cope with increased workload?
+  - Summer intern?
+  - Need to figure out what leadership has in mind.
+- [ ] Better process to address new users' questions on github
+- benchmark publishing?
+  - [ ] revert snapshot item
+  - [ ] add docs to release and benchmark-test to explain gotchas
+- [ ] Find some way of giving appreciation to early adopters
 
 ## 2021.02.22 -- Standup
 
