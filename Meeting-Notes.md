@@ -29,9 +29,6 @@ requests. By doing so, we make sure that:
 
 ### What didn't go well
 
-- stuck with the reply to Alexander (need to figure out how deal with that in the future)
-  - We'll need to find a way to deal with persistent disagreements from external contributors
-  - Causes context switching, do we need to be more careful about keeping out of band contributions on the backlog until we have bandwidth for them?
 - ad hoc decisions to change pretty-writing
   - Stemmed from counterexample printing
   - The change was necessary, but our handling was too improvised
@@ -50,9 +47,6 @@ requests. By doing so, we make sure that:
 - [ ] Instead of increasing scope of work items, create followup issues and deal with them sequentially
 - [ ] Schedule a "feature audit" to make sure our CLI is sensible and well tested
 - [ ] Write a document that exposes our API
-- Hiring to cope with increased workload?
-  - Summer intern?
-  - Need to figure out what leadership has in mind.
 - [ ] Better process to address new users' questions on github
 - benchmark publishing?
   - [ ] revert snapshot item
