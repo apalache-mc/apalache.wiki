@@ -49,8 +49,8 @@ requests. By doing so, we make sure that:
 - [ ] Write a document that exposes our API
 - [ ] Better process to address new users' questions on github
 - benchmark publishing?
-  - [ ] revert snapshot item
-  - [ ] add docs to release and benchmark-test to explain gotchas
+  - [x] revert snapshot item
+  - [x] add docs to release and benchmark-test to explain gotchas
 - [ ] Find some way of giving appreciation to early adopters
 
 ## 2021.02.22 -- Standup
