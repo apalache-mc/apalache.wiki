@@ -12,6 +12,40 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Monthly Planning -- 2021.03.01
+
+### March
+
+- Igor:
+    - Integrating the type checking. Slow, error prone work, but making progress.
+        - It's painful to have two type checkers
+            - Shon: Aren't we gearing up to have 2 checkers still, with Jure's type inference (which will include the checker)
+                - Igor: These may converge.
+- Shon:
+    - Packaging
+        - This will be important for the Alpha
+- Jure:
+    - JSON encoding etc.
+
+### Future directions
+
+- Alpha Release in early April
+- Better SMT encoding
+  - First choice, but should depend on user input
+  - But if usability is a bigger blocker, then we should focus on this
+- Translation to Scala/Python
+- Importer to our internal representation
+- Preprocessing code
+    - We could try doing something like partial evaluation during, to simplify and optimize expressions, and providing the SMT encoding more opportunities.
+- Our main challenge is supporting the full scope of TLA+
+- MBT Support and integration
+    - Using PBT generators for the data structures?
+        - Can produce Data that you can abstract to high-level representation.
+        - Then testing against the TLA predicate.
+        - Can translate some part of specs to type-level, then refine with predicates for PBT?
+        - Going from what we have generated to TLA space is easy than going the other way
+- Benchmarking "product"
+
 ## Retro -- 2021.02.25
 
 ### What went well
