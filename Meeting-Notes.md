@@ -12,6 +12,54 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Standup -- 2021.03.08
+
+- Josef: What's the plan to plan to the work for the Viennese grant?
+    - Meeting with admin people next week: boot strapping meeting
+        - Shon to schedule
+            - Not at Wed. 2pm
+            - Josef to go in meeting on March 18th, schedule this meeting for after that. 
+        - Preparation
+            - Review the proposal in advance
+            - Send proposal PDF to everyone
+        - Agenda 
+            - What's been written in the proposal
+            - What it implies for implementation
+            - Make a roadmap, and compare with current plans
+            
+### This week
+- Igor
+    - Type checker integration 
+- Jure
+    - ADR for JSON
+        - Don't currently have anyone using JSON deserialization
+            - But is anyone using deserialization?
+            - Depends on the serialization format.
+- Shon
+    - Tracer work
+        - CLosed Prototype milestone
+
+### Last week
+- Jure
+    - Merged JSON formatting etc.
+- Igor
+    - Tried turning off inlining for nullary operators
+        - Because inlining interferes with some optimizations
+        - Caused problems with cache of `CHOOSE` expressions
+            - With the inlining off it introduces non-determinism
+        - Also turned up some parser issues
+            - Recursive function parsing of included instance doesn't preserve `is_recursive` flag.
+            - Family of problems here: getting incorrect input from SANY parser 
+                - TLC and apalache now diverge on certain semantics.
+        - Not a pressing issue
+        - We'll postpone this until after the alpha release
+
+### Action items
+
+- [ ] Jure: open issue about parsing bug in SANY
+- [x] Shon: to schedule a meeting in late march for Vienna grant
+- [x] Shon: close release PR
+
 ## Monthly Planning -- 2021.03.01
 
 ### March
