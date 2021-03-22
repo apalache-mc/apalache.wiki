@@ -12,6 +12,64 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Standup -- 2021.03.22
+
+### This week
+
+- Igor: work on integrating the typechecker
+    - 100% on-board with types
+    - Types are catching problems
+    - Igor:
+        - Would like to make todo list and merge in PRs
+    - Jure: 
+        - Wish we had designed the work on the builder on this upfront
+    - Igor:
+        - I didn't know we had to do this work up front
+    - Jure:
+        - Type handling internally should be handled by pattern matching on arguments.
+        - Envision builder as determining type structure from the syntactic structure of its arguments.
+    - Igor:
+        - We use builder in 3 places
+            - to construct untyped
+            - construct typed
+            - in SMT which is not quite typed
+    - Jure:
+        - Issue with current approach: builder creates parallel structure, and this is only needed because typed and untyped expressions inject data after the fact.
+        - If pursuing explicit type tags, we only need manual annotation in builder for named expressions.
+            - For untyped we just manually pass the argument `Untyped`
+    - Jure:
+        - Suggestion for future:
+            - Make a parallel structure in its own PR
+            - Then refactoring PR that translates everything
+        - Wants builder to be the go to way of making TLA expressions
+            - Stop manually creating expressions
+            - Builder is the part of the code base that allows us to write smoother types.
+    - Approach to aliases
+        - Way aliases are being used should be replaced with variables
+        - Let's just move away from need to aliases at all
+        - If we have a better way to construct expressions maybe we don't need the aliases at all.
+    - Sketch for alternate architecture (Jure):
+        - Builder is parameterized on the "way we handle types"
+        - Two aspects of builder:
+            - Construct syntax tree
+            - Annotate syntax tree with types
+        - Suggest builder just constructs syntax tree
+            - A separate class to annotate
+        - Since builder always constructs expression bottom up, we don't have any sort of full type inference to cope with.
+    - Jure will write up proposal for alternate approach
+    - Lesson for the future:
+        - Don't commit to give talks on things that aren't in the repo yet
+- Jure: JSON ADR
+
+### Next week
+
+- Jure:
+    - Will look at open PR for running python examples
+- Igor:
+    - Merging in type checker PRs
+- Shon:
+    - Tracer
+
 ## Standup -- 2021.03.08
 
 - Josef: What's the plan to plan to the work for the Viennese grant?
