@@ -12,6 +12,35 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Retro - 2021.03.25
+
+### Went well
+
+- Integration of snowcat
+    - Making TLA+ feel like a programming language :)
+- Igor: we get more user feedback
+- refactoring and bugfixes
+
+
+### Didn't go well
+
+- "Heroic feats"
+- Didn't open space for retro ideation in advance
+- Old decisions are catching up to us? (maybe neutral)
+    - From learning more about language.
+    - Natural improvements
+
+### To improve
+
+- Avoiding heroic feats/burnout
+    - Don't commit to present on things not finished
+    - We should have our own timelines
+    - We shouldn't be afraid of pushing back deadlines when necessary
+    - Make sure to talk with each other when things are tough/conflicted etc
+        - In normal office setting we'd see this, be able to reach out to each other
+        - Takes more care in the remote environment
+- Next month: Send out reminder with link to pad to spawn thinking about retro stuff in advance
+
 ## Standup -- 2021.03.22
 
 ### This week
