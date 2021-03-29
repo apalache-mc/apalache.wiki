@@ -12,6 +12,55 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Standup - 2021.03.29
+
+### Last week
+
+- Igor - Still integrating snowcat
+- Jure - Typed builder
+- Shon - Tracer (and some code review)
+
+### This week
+
+- Igor
+    - Adding tutorial on types to documentation.
+        - Geared towards people who don't know how to write types.
+        - Some issues cleanup.
+    - Issues with recursive operators.
+        - Our elements are not ordered.
+            - If our elements were ordered, we could improve, but how do we order things like functions or records?
+        - We'll not deal with this until after the release.
+- Jure 
+    - Wrap up JSON ADR (+ new feature implementation)
+        - Deserialization
+            - Will need validation for reading in?
+            - We'll need to report decent error messages for nonsense ASTs
+            - Can implement this stuff incrementally
+        - Do we need to preserve the source info that may be present in the JSON in the Scala AST? 
+            - Possible uses: E.g., someone is generating JSON representation of TLA with a python function, wants to record the "source location" as the part of the python code that produces the expression.
+                - Shon: But then we're overloading the meaning of this field in the Scala data structures: sometimes it would mean source file location sometimes it would mean generating function location?
+            - Let's just make an issue, and we can discuss if needed and if so, how to implement.
+            - Let's ignore this for first implementation.
+    - SFP / OFP unification
+    - JSON Reader
+- Shon
+    - Hoping to spend some time at end of week on packaging.
+    - Needs to cut release.
+    - Address some brittleness in release pipeline.
+      - Not sure how off the top of my head...
+
+### Additional items
+
+- Pandemic is still bad :(
+  - But less sticks in nose on TV please 
+- Strategy meeting?
+    - next one is on a Holiday.
+    - Let's move it to Tuesday
+        - Plan what to propose for our Q2 work
+        - Also discuss what is blocking Alpha release
+- "Super suboptimal"
+    - Joseph: is this "optimal" or sub-suboptimal.
+
 ## Retro - 2021.03.25
 
 ### Went well
