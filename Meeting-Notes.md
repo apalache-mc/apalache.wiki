@@ -12,6 +12,79 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Strategy - 2021.04.06
+
+This milestone: https://github.com/informalsystems/apalache/milestone/32
+
+### Aim this month
+
+- Get the Alpha out
+
+### Usability issues for release?
+- We need to improve our UI concern
+  - TODO(Shon) See "The Inmates are Running the Asylum"
+    - Engineers tend to build things around what are easy to implement rather than what is best for users etc.
+    - Don't design your tools for experts or beginners, but for avg users.
+- TODO(All) We need to figure out who are our users:
+  - Who do we believe our users will be?
+  - What do I want to do as a user?
+      - Assume you know how to write TLA.
+      - Assume you have Apalache.
+      - What do you expect from this tool?
+  - Our default mode has been:
+      - Assumption has been: People want to write a spec to do a complete (or partial) verification.
+      - But, many people just want to
+          - Document
+          - Explore
+          - Think through things
+  - Need to write down different user profiles
+      - Let's find out the user profiles
+      - Let's then make decisions about the ones we want to support
+      - What about a user survey?
+          - "Survivors" vs "apologists"
+              - Apologists are louder
+              - Survivors tend to be quiter, and sometimes ashamed of the places they have difficulty
+          - come up with questionaire
+              - What do you do with it?
+              - What do you want to do with it?
+              - How long have you been using it?
+              - What do you use it for?
+              - Industry?
+              - Esp. target non-users, people who are interested but have been blocked or not quite enough to do.
+                  - We want to find out what they are using it for.
+          - Share draft with TLC folks to see if they have any input.
+      - Shon: The primary interface to the language is the language itself.
+          - let's keep in mind improvements/revisions to the language, that compile into our IR or the SMT arenas.
+          - We all agree this is on the roadmap, but it's some way down the line
+  - Invariants all users want to do:
+      - Jure: Execute the spec
+          - But because operators are not compositional in terms of the property we're trying to check, users can't develop in the way they usually do, which is write composable bits, try them, and then iterate and incrementally proceed.
+          - Igor: Something like unit or PBT tests etc.
+          - Debugging in isolation would help understand what's going
+      - Improved support for compositionality
+          - If users can check operators in isolation and they gradually refine the inputs, they'll likely end up converging upon inductive invariants.
+          - Currently trying to find inductive invariants is not very interactive.
+              - Something like REPL feedback?
+          - Easier for Apalache to check things locally than globally
+      - What is like Hoare calculus in TLA 
+      - What is it that makes compositionality hard in TLA
+          -  Actions? (Global state and its transitions)
+      - Any value to focusing on "instantaneous" and/or "pure" formulas?
+          - Formulas:
+              - Constant
+              - State level
+              - Action level
+- Shon: "Cloud Model Checking"
+  - Hash specs, then see if we have already existing traces.
+  - Igor: CF Unison
+      - Knowledge keeps accumulating
+      - Caching results (accumulating)
+
+### Action items
+
+- [x] Need to write down different user profiles: https://github.com/informalsystems/apalache/issues/720 
+- [x] Come up with questionnaire: https://github.com/informalsystems/apalache/issues/721
+
 ## Standup - 2021.03.29
 
 ### Last week
