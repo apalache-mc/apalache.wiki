@@ -12,6 +12,34 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Standup - 2021.04.12
+
+- Prioritizing support for MBT and TLA+ Unit testing (using generators)
+
+### Last week
+
+- Igor: 
+    - Testing generators
+        - Needs feedback/insight from user support
+    - Refactoring IR, renaming operators
+    - Refactoring formal params
+- Jure: Json ADR refinement
+    - Under view and editing
+- Shon: Releasing artifacts with no version suffix
+
+### This week
+
+- Igor:
+    - Finishing operator renaming
+    - Continue work on test generation
+- Jure:
+    - Daemon mode/JSON server ADR ideas etc.
+      - See https://github.com/informalsystems/apalache/issues/730
+- Shon:
+    - Troubleshoot build
+    - Review Alexandre's PR
+    - Packaging
+
 ## Strategy - 2021.04.06
 
 This milestone: https://github.com/informalsystems/apalache/milestone/32
