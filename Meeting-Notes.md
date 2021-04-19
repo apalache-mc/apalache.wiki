@@ -12,6 +12,31 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+## Standup - 2021.04.19
+
+### Last week
+
+- JSON Adr merged in
+- Release process is still brittle :(
+
+### This week
+
+- Jure:
+    - Self-typing builder? How to move forward?
+        - Add the Etc expression into the same PR
+        - Does this fit with our current priorities?
+            - Will spike on that this week.
+            - If not done by next week, we'll consider postponing.
+    - Look into ser/de libraries for Scala, can we use this for the JSON ADR
+        - Pick a maintained library
+        - Let's do some exploratory work on this
+- Igor:
+    - Continuing work on testing RFC
+        - Testing looks like its becoming a way to help guide us towards compositional specs?
+- Shon:
+    - Should find a feature or issue to guide deeper engagement
+    - Otherwise, won't do much due to piweek focus.
+
 ## Standup - 2021.04.12
 
 - Prioritizing support for MBT and TLA+ Unit testing (using generators)
