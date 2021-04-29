@@ -8,4 +8,4 @@
 
 ### Development
 
-- (private) project board: https://github.com/orgs/informalsystems/projects/4
+- (private) project board: https://github.com/orgs/informalsystems/projects/20
