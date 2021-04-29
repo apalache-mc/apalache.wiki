@@ -12,6 +12,72 @@ requests. By doing so, we make sure that:
 
 # Apalache Meeting Notes
 
+
+## Standup - 2021.04.26
+
+### Last week
+
+- Igor:
+    - User Stories
+        - First draft
+        - Needs review and more input?
+        - Not clear on all goals
+    - How are the personae supposed to guide us?
+        - We identify which ones we want to support and which ones we don't really want to support.
+        - When people ask us to support someone in the future, we can use it to identify people we don't want to support.
+        - Meant to help us stay in focus.
+            - When anyone wants to add a new feature, we can determine which persona we want to add.
+- Shon: 
+    - Some CI cludge.
+        - Time for some touch up work here?
+        - Might we postpone until Q3?
+- The need for incremental changes
+    - We should clarify exactly what we need here, who it supports, and how.
+    - Maybe we need to rethink the way we are doing transformation passes?
+        - The more optimizations we add the more problems we add.
+    - Jure:
+        - We should be able to do transformations locally, if we just change our current approach.
+    - Igor: Let's look at static analysis techniques
+    - Jure:
+        - Our current unit of compilation is a module.
+        - But if we narrow our unit of compilation, we should get this locality.
+    - Jure:
+        - Let's not implement this until we have a proper discussion of architecture.
+        - All agreed.
+    - Let's keep this in mind, and gather ideas/approaches
+        - Let's make an issue, and let ideas percolate
+        - This is related to the server but as an eventual enhancement, not as a blocking requirement
+- PIWEEK
+    - Igor
+- Jure
+    - Working on the self-typing builder
+        - Trouble using Etc
+            - Some unimplemented operators.
+            - Indicates a need for a different approach to the Etc API.
+            - 
+- re: refactoring
+    - we have significant pressure to implement new features
+    - Jure: 
+        - should budget time to fix existing issues
+    - Igor:
+        - we need to sell our refactoring
+    - Shon:
+        - But there should be room for working driven by passion/interest/felt need.
+   
+### This week
+
+- Shon: 
+    - Devote 1-2 days on a beginner tutorial? (Put in the apalache-sandbox, and in support of https://github.com/informalsystems/strategy/blob/main/2021/Q2/CAPRI/apalache.md#framework-for-unit-testing-high-priority)
+        - Approach this from the manual, plan also on updating the manual as we go.
+- Jure:
+    - To explore ser/de
+    - Will open issue planning refactor of Etc interface
+        - Will then work on this over the next week or two.
+        - Justified ito support for maintainability & advancing testing work (since it relies on typing)
+- Igor:
+    - Will be focused on fixing the new issues
+    - Then testing stuff?
+
 ## Standup - 2021.04.19
 
 ### Last week
