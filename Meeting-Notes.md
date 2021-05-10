@@ -13,6 +13,87 @@ requests. By doing so, we make sure that:
 # Apalache Meeting Notes
 
 
+## Strategy - 2021.05.03
+
+### Customer updates
+
+- Andrey: What is status with respect to MBT support?
+  - Unit testing
+  - Concerned about deprioritizing of 542 (--continue)
+      - Igor: We aim to support that as a special use-case of the server mode.
+      - Andrey: Concerned that it would be easier and faster to implement #542 rather than wait for the server mode to be implemented.
+  - What is MBT timeline and need for the feature in #542
+      - By end of Q2
+      - Shon: Are you currently blocked on this?
+  - Can use randomization and guided search for short term:
+      - https://apalache.informal.systems/docs/apalache/tuning.html
+  - Needs transitions &
+  - If MBT has support for this, we can start uncovering subtle bugs
+      - Igor: Can't you start uncovering subtle bugs already?
+  - MBT wants to be able to programmatically call transition executor API
+      - Igor: JSON server seams like the right way to provide this.
+      - How long will it take us to implement?
+          - Igor:
+              - ~1 week For very simple prototype
+              - Much longer for robust implementation
+          - Shon: Could we do a spike on this for 2 weeks?
+          - We all have audits pending
+  - Alternative: just provide number of transitions, would have MBT OK for now.
+      - How difficult?
+          - Add one operator to record `NTransitions == n`
+  - Jure: 
+      - Availability: may suspend contract work in May.
+  - Conclusion:
+      - MBT will try using random mode, if this is good enough, that will be the short-term solution.
+          - Also, in the mean time, MBT has bug fixes and hardening of architecture to work on.
+      - If MBT is stuck, we'll implement a special feature, which is just a workaround, with the understanding that it will be going away in Q3
+          - TODO: Check in next week
+      - In the meantime, we'll continue prioritizing the "correct" implementation
+      - Meta:
+          - In coordinating work, MBT side shouldn't have to be concerned with our implementation strategies (tho of course substantive input on architectural decisions is welcome)
+          - Rather, they can/should let us know their time lines and what they need, and we can estimate and commit to delivering certain features to meet the needs.
+  - What's the current bottleneck for finding bugs?
+      - We're not providing the coverage we could be with MBT, because only checking one possible point in the search space.
+      - Developers are using MBT, an surprised there is no automated searching of space of behaviors.
+      
+### Plans
+
+- Jure will be out this month to focus on thesis
+  - Will finish the JSON reader in the meantime.
+    - TODO Shon: Tell Andrey that we are deleting the old JSON serialization format.
+  - Will open issue on ADR for package/module restructuring
+- Igor: working on prototype for unit testing
+  - Will spend 1-2 days, and postpone if it doesn't converge.
+  - Start writing a proposal on the server architecture
+- Shon:
+  - ADR for server/daemon mode
+      - Take current checker module, but instead of running it, start a server, a process queries to the transition executor (specified in ADR3)
+      - Let's also bake in support for LSP protocol support.
+      - Should also feed into online use
+      - Should feed into REPL usage?
+      - RPC into the transition executor ADR
+          - Gives us more incrementality
+          - Will let us roll back and take different steps
+          - Let's us expose the "symbolic execution" functionality 
+              - We're actually doing symbolic execution, but even more powerfully than many applications (because we explore branches)
+      - Aim is to avoid adding too m
+      - Let's aim for a deep API
+      - Symbolic model checking is very easy, in a sense.
+          - Not so much to it.
+          - Once we have the translation into SMT, the model checking is simple.
+      - Recalling the DFS mode we had before
+  - Tutorial on transition from basic TLA+ knowledge to basic use of Apalache.
+   
+### re: Strategy
+
+- We'll have prototyping features of both high priority strategies
+- Most stretch goals will not be met
+
+### Other topics
+
+- How can we reduce the size of the IR?
+    - Open issue to say "Remove toString" from the IR
+
 ## Standup - 2021.04.26
 
 ### Last week
