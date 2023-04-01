@@ -1,6 +1,8 @@
 
 ## Resources
 
+[[Product Overview]]
+
 ### Websites
 
 - Current webpage: https://apalache.informal.systems
